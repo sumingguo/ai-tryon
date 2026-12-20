@@ -46,7 +46,6 @@ FastapiAdmin/
 │   │   ├── plugin/module_app/tryon/      # 虚拟试衣
 │   │   ├── plugin/module_ai/             # AI 对话/工具
 │   │   └── core/milvus.py                # Milvus 连接与集合管理
-│   └── plugin/module_app/                # 业务模块入口
 └── frontend/                              # 管理后台前端
 docker-compose-milvus.yml                  # Milvus + etcd + MinIO 本地依赖
 Dockerfile / docker-compose.*.yml          # 三环境部署
