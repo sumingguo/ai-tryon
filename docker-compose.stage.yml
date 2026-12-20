@@ -1,0 +1,42 @@
+services:
+  ai-tryon-backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ai-tryon-backend:stage
+    container_name: ai-tryon-stage
+    ports:
+      - "8001:8001"
+    volumes:
+      - ./FastapiAdmin/backend:/app
+      - ./FastapiAdmin/backend/static:/app/static
+      - ./FastapiAdmin/backend/logs:/app/logs
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    dns:
+      - 8.8.8.8
+      - 114.114.114.114
+      - 223.5.5.5
+    environment:
+      - ENVIRONMENT=dev
+      - DATABASE_HOST=host.docker.internal
+      - REDIS_HOST=host.docker.internal
+      - MILVUS_HOST=host.docker.internal
+    networks:
+      - ai_tryon_network
+    restart: unless-stopped
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8001/api/v1/docs"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+networks:
+  ai_tryon_network:
+    driver: bridge

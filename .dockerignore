@@ -1,0 +1,121 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Python
+__pycache__
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 虚拟环境
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 测试
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+*.cover
+.cache
+nosetests.xml
+coverage.xml
+*.coveragerc
+
+# 日志
+*.log
+logs/
+*.log.*
+
+# 环境变量文件
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# 数据库
+*.db
+*.sqlite
+*.sqlite3
+
+# 静态文件和上传文件
+static/upload/
+static/temp/
+
+# 前端
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp
+.pnp.js
+dist/
+build/
+
+# Docker
+docker-compose.override.yml
+.dockerignore
+Dockerfile*
+
+# CI/CD
+.gitlab-ci.yml
+
+# 临时文件
+*.tmp
+*.temp
+tmp/
+temp/
+
+# 文档
+*.md
+!README.md
+docs/
+
+# 配置文件
+config/
+!config/supervisor/
+!config/scripts/
+
+# Alembic
+alembic/versions/*.pyc
+
+# 其他
+.cursor/
+.agents/
+*.bak
+*.orig

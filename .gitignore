@@ -1,0 +1,44 @@
+__pycache__
+.vscode
+.idea
+.DS_Store
+.git
+.kiro
+.history
+.cursor
+volumes
+
+# Python 虚拟环境
+FastapiAdmin/backend/venv/
+*.pyc
+*.pyo
+*.egg-info/
+
+# 环境配置文件
+.env
+.env.local
+.env.dev
+.env.prod
+FastapiAdmin/backend/env/.env.dev
+FastapiAdmin/backend/env/.env.prod
+
+# Docker 和日志
+logs/
+*.log
+
+# --- 脱敏发布用 ---
+.env
+.env.*
+!.env.example
+runtime/
+logs/
+uploads/
+upload/
+*.log
+*.sql
+*.mp4
+*.pdf
+__pycache__/
+*.pyc
+.idea/
+.history/
